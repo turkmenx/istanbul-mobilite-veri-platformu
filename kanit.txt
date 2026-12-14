@@ -1,0 +1,10 @@
+Oturum 4 ödevi sınanıyor.
+
+Ödev dosyası ikinci kez çalışıyor.
+
+  Ödev dosyası           TAMAM  MERGE var, anahtar DATE_TIME ve GEOHASH, tablo silinmiyor
+  Trafik silver tablosu  TAMAM  1071915 satır (Ocak 957453, 1 Şubat 57164, 2 Şubat 57298), kaynakla fark yok
+  Tekrar çalıştırma      TAMAM  dosya ikinci kez çalıştı; satır, araç ve snapshot sayısı değişmedi
+
+Ödev tamam. Kanıt kodu: AE6184 (GitHub kullanıcısı: turkmenx)
+https://github.com/turkmenx/istanbul-mobilite-veri-platformu.git
